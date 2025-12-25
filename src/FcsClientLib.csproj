@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net6.0;net8.0;net10.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FcsApi</RootNamespace>
+    <AssemblyName>FcsClient</AssemblyName>
+    <Version>4.0.0</Version>
+    <Authors>FCS API</Authors>
+    <Company>FCS API</Company>
+    <Description>C# WebSocket client library for real-time Forex, Crypto, and Stock data from FCS API</Description>
+    <PackageProjectUrl>https://fcsapi.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/fcsapi/websocket-csharp</RepositoryUrl>
+    <PackageTags>forex;crypto;stock;websocket;realtime;trading;fcsapi</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
